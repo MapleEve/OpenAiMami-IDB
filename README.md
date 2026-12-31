@@ -29,6 +29,20 @@ unzip 1.2.3/AiMaMi-1.2.3-windows.zip  # -> windows/AiMaMi-1.2.3-windows.i64
 
 ## Archives
 
+### 1.2.8
+
+- Files (split per platform to stay under upload limits):
+  - `1.2.8/AiMaMi-1.2.8-macos.zip` — `93706516` bytes — SHA-256 `d781d17fc30af500f3bfd07986dd02033ffbf78411c35269cda7f933d960cb79`
+  - `1.2.8/AiMaMi-1.2.8-windows.zip` — `125223047` bytes — SHA-256 `792e8b8e57c343d7e303ae36f313b35dd78802ec0b126e81b0dce546d4152028`
+- Contents: macOS 1.2.8 and Windows 1.2.8 compressed single-file i64 databases
+
+| Entry | Size | SHA-256 |
+| --- | ---: | --- |
+| `macos/AiMaMi-1.2.8-macos.i64` | `94073821` bytes | `8b84bacb560379b56f4294ad027e9839b173425a2448c36ac412ff2e3bb3c38c` |
+| `windows/AiMaMi-1.2.8-windows.i64` | `127054812` bytes | `5c8f53a6b6c94ce51c1c96526d854537191238d4474bc6ee5123b33381ae7dac` |
+
+> 1.2.8 is the latest version. Both platforms ship compressed single-file `IDB_COMPRESSED` databases with no sidecars and the non-Relay 95-command dual-platform static closure; Relay is excluded.
+
 ### 1.2.7
 
 - File: `1.2.7/AiMaMi-1.2.7-i64-databases.zip`
@@ -43,7 +57,7 @@ unzip 1.2.3/AiMaMi-1.2.3-windows.zip  # -> windows/AiMaMi-1.2.3-windows.i64
 | `windows/AiMaMi-1.2.7-windows-release.i64` | `95184111` bytes | `497ec0340e584c3036995ef15fbf9d98570e9f17f4ec0f2c2bbce7fcf06af358` |
 | `windows/AiMaMi-1.2.7-windows-pre.i64` | `96153747` bytes | `3ed5cebadff6e17d54b764263e0b0c828936edfdd49a2aacc4c7ee38c4e4556c` |
 
-> 1.2.7 is the latest version. Starting from this release each platform ships both the stable (`-release`) and pre-release (`-pre`) databases. All four carry the 1.2.7 delta functions with names, comments and module folders; the macOS (symbol-rich) databases cover all application functions, the Windows (stripped) databases recover command handler names and per-module attribution.
+> Starting from this release each platform ships both the stable (`-release`) and pre-release (`-pre`) databases. All four carry the 1.2.7 delta functions with names, comments and module folders; the macOS (symbol-rich) databases cover all application functions, the Windows (stripped) databases recover command handler names and per-module attribution.
 
 ### 1.2.6
 
